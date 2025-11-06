@@ -51,3 +51,18 @@ console.log("\n=== Tests supplémentaires ===\n");
 console.log("mergeSort([5, 4, 3, 2, 1]):", mergeSort([5, 4, 3, 2, 1]));
 console.log("mergeSort([10, -5, 0, 3, -1]):", mergeSort([10, -5, 0, 3, -1]));
 console.log("mergeSort([7, 7, 7, 7]):", mergeSort([7, 7, 7, 7]));
+
+const obj =  {
+    a: {
+        b: {
+            c: 42
+        }
+    }
+};
+
+function get(obj, key) {
+    
+}
+
+get(obj, 'a.b.c'); // 42
+get(obj, 'a.b'); // { c: 42 }
